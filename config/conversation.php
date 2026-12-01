@@ -26,7 +26,7 @@ return [
     |
     */
 
-    'path' => app_path('Conversation'),
+    'path' => app_path('Conversations'),
 
     /*
     |--------------------------------------------------------------------------
